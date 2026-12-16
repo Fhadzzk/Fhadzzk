@@ -161,4 +161,6 @@ else if(a=="photo")document.getElementById("ph").click();else if(a=="tip")tip(v)
 A.addEventListener("change",e=>{if(e.target.id=="ph")photo(e.target)});
 A.addEventListener("keydown",e=>{if(e.key=="Enter"&&e.target.id=="mi")send()});
 draw();
-</script></body></html>
+</script>
+</body>
+</html>
